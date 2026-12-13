@@ -28,47 +28,47 @@
     {
       "country": "US",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-US.yaml",
-      "bytes": 254278,
-      "downloaded": 744,
-      "rejected": 76,
-      "deduplicated": 400,
-      "embedded": 268,
-      "usable": 268
+      "bytes": 242897,
+      "downloaded": 701,
+      "rejected": 92,
+      "deduplicated": 342,
+      "embedded": 267,
+      "usable": 267
     },
     {
       "country": "JP",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-JP.yaml",
-      "bytes": 43180,
-      "downloaded": 123,
-      "rejected": 19,
-      "deduplicated": 40,
-      "embedded": 64,
-      "usable": 64
+      "bytes": 42302,
+      "downloaded": 124,
+      "rejected": 22,
+      "deduplicated": 33,
+      "embedded": 69,
+      "usable": 69
     },
     {
       "country": "SG",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-SG.yaml",
-      "bytes": 77656,
-      "downloaded": 206,
-      "rejected": 23,
-      "deduplicated": 118,
-      "embedded": 65,
-      "usable": 65
+      "bytes": 68721,
+      "downloaded": 180,
+      "rejected": 24,
+      "deduplicated": 95,
+      "embedded": 61,
+      "usable": 61
     }
   ],
   "source_totals": {
-    "bytes": 375114,
-    "downloaded": 1073,
-    "rejected": 118,
-    "deduplicated": 558,
+    "bytes": 353920,
+    "downloaded": 1005,
+    "rejected": 138,
+    "deduplicated": 470,
     "embedded": 397,
     "usable": 397
   },
   "country_locations_verified": false,
   "country_node_counts": {
-    "US": 268,
-    "JP": 64,
-    "SG": 65
+    "US": 267,
+    "JP": 69,
+    "SG": 61
   },
   "pure_warp_route_mappings": [],
   "donor_warp_route": "WARP-chained external exit",
