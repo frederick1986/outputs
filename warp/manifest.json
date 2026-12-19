@@ -10,13 +10,13 @@
     "usque-custom-pro.yaml",
     "combined.yaml"
   ],
-  "node_count": 1040,
+  "node_count": 984,
   "warp_node_count": 56,
-  "external_node_count": 984,
+  "external_node_count": 928,
   "file_node_counts": {
     "masque.yaml": 56,
-    "usque-custom-pro.yaml": 1040,
-    "combined.yaml": 1040
+    "usque-custom-pro.yaml": 984,
+    "combined.yaml": 984
   },
   "account_reused": true,
   "registered_accounts": 0,
@@ -28,47 +28,47 @@
     {
       "country": "US",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-US.yaml",
-      "bytes": 385461,
-      "downloaded": 1093,
+      "bytes": 399189,
+      "downloaded": 1100,
       "rejected": 65,
-      "deduplicated": 236,
-      "embedded": 792,
-      "usable": 792
+      "deduplicated": 316,
+      "embedded": 719,
+      "usable": 719
     },
     {
       "country": "JP",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-JP.yaml",
-      "bytes": 49291,
-      "downloaded": 145,
-      "rejected": 30,
-      "deduplicated": 54,
-      "embedded": 61,
-      "usable": 61
+      "bytes": 68993,
+      "downloaded": 198,
+      "rejected": 41,
+      "deduplicated": 76,
+      "embedded": 81,
+      "usable": 81
     },
     {
       "country": "SG",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-SG.yaml",
-      "bytes": 132068,
-      "downloaded": 374,
-      "rejected": 68,
-      "deduplicated": 175,
-      "embedded": 131,
-      "usable": 131
+      "bytes": 130454,
+      "downloaded": 365,
+      "rejected": 64,
+      "deduplicated": 173,
+      "embedded": 128,
+      "usable": 128
     }
   ],
   "source_totals": {
-    "bytes": 566820,
-    "downloaded": 1612,
-    "rejected": 163,
-    "deduplicated": 465,
-    "embedded": 984,
-    "usable": 984
+    "bytes": 598636,
+    "downloaded": 1663,
+    "rejected": 170,
+    "deduplicated": 565,
+    "embedded": 928,
+    "usable": 928
   },
   "country_locations_verified": false,
   "country_node_counts": {
-    "US": 792,
-    "JP": 61,
-    "SG": 131
+    "US": 719,
+    "JP": 81,
+    "SG": 128
   },
   "pure_warp_route_mappings": [],
   "donor_warp_route": "WARP-chained external exit",
