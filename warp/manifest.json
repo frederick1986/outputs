@@ -10,13 +10,13 @@
     "usque-custom-pro.yaml",
     "combined.yaml"
   ],
-  "node_count": 1115,
+  "node_count": 1142,
   "warp_node_count": 56,
-  "external_node_count": 1059,
+  "external_node_count": 1086,
   "file_node_counts": {
     "masque.yaml": 56,
-    "usque-custom-pro.yaml": 1115,
-    "combined.yaml": 1115
+    "usque-custom-pro.yaml": 1142,
+    "combined.yaml": 1142
   },
   "account_reused": true,
   "registered_accounts": 0,
@@ -28,45 +28,45 @@
     {
       "country": "US",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-US.yaml",
-      "bytes": 474311,
-      "downloaded": 1301,
-      "rejected": 87,
-      "deduplicated": 371,
-      "embedded": 843,
-      "usable": 843
+      "bytes": 485752,
+      "downloaded": 1328,
+      "rejected": 85,
+      "deduplicated": 373,
+      "embedded": 870,
+      "usable": 870
     },
     {
       "country": "JP",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-JP.yaml",
-      "bytes": 59126,
-      "downloaded": 166,
-      "rejected": 40,
-      "deduplicated": 56,
+      "bytes": 54431,
+      "downloaded": 156,
+      "rejected": 32,
+      "deduplicated": 54,
       "embedded": 70,
       "usable": 70
     },
     {
       "country": "SG",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-SG.yaml",
-      "bytes": 124618,
-      "downloaded": 333,
-      "rejected": 65,
-      "deduplicated": 122,
+      "bytes": 121022,
+      "downloaded": 325,
+      "rejected": 58,
+      "deduplicated": 121,
       "embedded": 146,
       "usable": 146
     }
   ],
   "source_totals": {
-    "bytes": 658055,
-    "downloaded": 1800,
-    "rejected": 192,
-    "deduplicated": 549,
-    "embedded": 1059,
-    "usable": 1059
+    "bytes": 661205,
+    "downloaded": 1809,
+    "rejected": 175,
+    "deduplicated": 548,
+    "embedded": 1086,
+    "usable": 1086
   },
   "country_locations_verified": false,
   "country_node_counts": {
-    "US": 843,
+    "US": 870,
     "JP": 70,
     "SG": 146
   },
